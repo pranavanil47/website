@@ -1,0 +1,5 @@
+CSEC.471.601 - Penetration Testing
+There are 7 known vulnerabilities
+Have fun 
+There is a flag at /root/flag.txt
+the password is same as admin 
